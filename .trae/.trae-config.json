@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "project": {
+    "name": "EveryRecord",
+    "type": "personal-productivity",
+    "technologyStack": "dotnet-react"
+  },
+  "modules": {
+    "memory": {
+      "enabled": true,
+      "storageFormat": "json",
+      "autoBackup": true,
+      "retentionDays": 90
+    },
+    "tasks": {
+      "enabled": true,
+      "autoTracking": true,
+      "categories": ["setup", "backend", "frontend", "database", "testing", "deployment", "documentation"]
+    },
+    "config": {
+      "enabled": true,
+      "validation": true,
+      "hotReload": true
+    },
+    "requirements": {
+      "enabled": true,
+      "changeTracking": true,
+      "versionControl": true
+    },
+    "data": {
+      "enabled": true,
+      "encryption": false,
+      "compression": true
+    }
+  },
+  "performance": {
+    "cacheEnabled": true,
+    "lazyLoading": true,
+    "maxFileSize": "10MB",
+    "autoCleanup": true
+  },
+  "security": {
+    "accessControl": "project-level",
+    "encryption": "optional",
+    "backupStrategy": "daily"
+  }
+}

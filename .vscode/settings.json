@@ -1,0 +1,13 @@
+{
+    "editor.aiStats.enabled": true,
+    "search.useIgnoreFiles": true,
+    "files.watcherExclude": {
+        "**/.git/objects/**": true,
+        "**/.git/subtree-cache/**": true,
+        "**/.hg/store/**": true,
+        "**/.idea/**": false
+    },
+    "files.exclude": {
+        ".idea": false
+    }
+}

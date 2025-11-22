@@ -1,0 +1,13 @@
+﻿services:
+  everyrecord.webapi:
+    image: everyrecord.webapi
+    build:
+      context: .
+      dockerfile: EveryRecord.WebApi/Dockerfile
+
+  everyrecord.http:
+    image: everyrecord.http
+    build:
+      context: .
+      dockerfile: EveryRecord.Http/Dockerfile
+

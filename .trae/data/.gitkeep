@@ -1,0 +1,12 @@
+# Data Storage Directory
+
+This directory is used for storing runtime data, cache files, and other generated content during Trae IDE development.
+
+## Purpose
+- Runtime data storage
+- Cache files
+- Temporary files
+- Generated content
+
+## Note
+This file ensures the directory is tracked by Git even when empty.

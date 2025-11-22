@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="compose.yaml" />
+  </Folder>
+  <Project Path="EveryRecord.AppHost/EveryRecord.AppHost.csproj" />
+  <Project Path="EveryRecord.Application/EveryRecord.Application.csproj" Id="c65ca56b-0a11-46f0-988d-f10311f9ee02" />
+  <Project Path="EveryRecord.Domain/EveryRecord.Domain.csproj" />
+  <Project Path="EveryRecord.Http/EveryRecord.Http.csproj" />
+  <Project Path="EveryRecord.Infrastructure/EveryRecord.Infrastructure.csproj" />
+  <Project Path="EveryRecord.Shared/EveryRecord.Shared.csproj" />
+</Solution>

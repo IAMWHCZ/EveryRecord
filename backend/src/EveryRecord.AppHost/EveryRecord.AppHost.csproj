@@ -1,0 +1,16 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.0.0">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <UserSecretsId>c74c458b-d405-4865-8e9b-31f48db4ebf5</UserSecretsId>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\EveryRecord.Http\EveryRecord.Http.csproj" />
+      <PackageReference Include="Aspire.Hosting.SqlServer" Version="9.0.0" />
+    </ItemGroup>
+
+</Project>

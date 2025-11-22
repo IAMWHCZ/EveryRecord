@@ -1,0 +1,57 @@
+{
+  "technologyConstraints": {
+    "dotnet": {
+      "version": ".NET 10",
+      "targetFramework": "net10.0",
+      "languageVersion": "latest",
+      "nullableReferenceTypes": true
+    },
+    "react": {
+      "version": "19",
+      "typescript": {
+        "version": "latest",
+        "strictMode": true
+      },
+      "features": ["Server Components", "Suspense", "Concurrent Features"]
+    }
+  },
+  "projectConstraints": {
+    "personalProject": {
+      "singleUser": true,
+      "dataOwnership": "User owns all data",
+      "privacyFirst": true,
+      "offlineCapable": true
+    },
+    "contentManagement": {
+      "flexibleContentTypes": true,
+      "richTextSupport": true,
+      "mediaHandling": true,
+      "searchFunctionality": true,
+      "exportImport": true
+    }
+  },
+  "developmentConstraints": {
+    "performance": {
+      "maxResponseTime": "200ms for API calls",
+      "bundleSize": "Maximum 500KB per route",
+      "lazyLoading": "Required for large datasets"
+    },
+    "accessibility": {
+      "wcagCompliance": "WCAG 2.1 Level AA",
+      "keyboardNavigation": true,
+      "screenReaderSupport": true,
+      "colorContrast": "Minimum 4.5:1"
+    },
+    "browserSupport": {
+      "modernBrowsers": true,
+      "mobileResponsive": true,
+      "progressiveEnhancement": true
+    }
+  },
+  "deploymentConstraints": {
+    "containerization": "Docker support required",
+    "scalability": "Single-user optimized",
+    "backupStrategy": "Automated daily backups",
+    "dataPortability": "Export to common formats"
+  }
+}

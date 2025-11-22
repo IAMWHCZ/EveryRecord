@@ -1,0 +1,93 @@
+{
+  "codingStandards": {
+    "csharp": {
+      "namingConventions": {
+        "classes": "PascalCase",
+        "methods": "PascalCase",
+        "properties": "PascalCase",
+        "fields": "camelCase with underscore prefix",
+        "constants": "UPPER_CASE"
+      },
+      "bestPractices": [
+        "Use dependency injection",
+        "Follow SOLID principles",
+        "Implement proper error handling",
+        "Write comprehensive unit tests",
+        "Use async/await for I/O operations"
+      ]
+    },
+    "typescript": {
+      "namingConventions": {
+        "interfaces": "PascalCase with I prefix",
+        "classes": "PascalCase",
+        "functions": "camelCase",
+        "variables": "camelCase",
+        "constants": "UPPER_CASE"
+      },
+      "bestPractices": [
+        "Enable strict mode",
+        "Use proper type definitions",
+        "Implement error boundaries",
+        "Follow React hooks rules",
+        "Use functional components preferentially"
+      ]
+    }
+  },
+  "architectureRules": {
+    "backend": {
+      "cleanArchitecture": {
+        "domainLayer": "Contains business logic and entities",
+        "applicationLayer": "Contains use cases and application services",
+        "infrastructureLayer": "Contains data access and external services",
+        "presentationLayer": "Contains API controllers and DTOs"
+      },
+      "repositoryPattern": true,
+      "dependencyInjection": true,
+      "apiVersioning": true
+    },
+    "frontend": {
+      "componentStructure": {
+        "atomicDesign": true,
+        "reusableComponents": true,
+        "properStateManagement": true
+      },
+      "performance": {
+        "codeSplitting": true,
+        "lazyLoading": true,
+        "bundleOptimization": true
+      }
+    }
+  },
+  "securityRules": {
+    "authentication": "JWT tokens with secure storage",
+    "authorization": "Role-based access control",
+    "dataProtection": "Encryption for sensitive data",
+    "inputValidation": "Comprehensive validation on all inputs",
+    "corsPolicy": "Strict CORS configuration"
+  },
+  "qualityStandards": {
+    "codeCoverage": "Minimum 80%",
+    "documentation": "XML comments for public APIs",
+    "logging": "Structured logging with proper levels",
+    "monitoring": "Application performance monitoring"
+  },
+  "collaborationRules": {
+    "requirementApproval": {
+      "description": "所有需求必须先与用户讨论并得到确认后才能开始实现",
+      "process": [
+        "识别和分析需求",
+        "与用户讨论需求细节",
+        "获得用户明确确认",
+        "创建相应的开发任务",
+        "开始需求实现"
+      ],
+      "mandatory": true,
+      "escalation": "如有疑问，必须先询问用户，不得擅自决定"
+    },
+    "communication": {
+      "clarification": "遇到不确定的需求或技术选型时，必须向用户询问",
+      "progressUpdates": "定期向用户汇报开发进展",
+      "blockerNotification": "遇到阻碍或问题时，及时通知用户"
+    }
+  }
+}

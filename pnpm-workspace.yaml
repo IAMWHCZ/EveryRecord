@@ -1,0 +1,13 @@
+packages:
+  # 包含所有packages目录下的子目录
+  - 'packages/**'
+  - 'apps/**'
+  
+  # 排除node_modules目录
+  - '!**/node_modules/**'
+  
+  # 不包含dist目录
+  - '!**/dist/**'
+  
+  # 不包含build目录
+  - '!**/build/**'

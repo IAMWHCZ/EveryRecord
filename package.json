@@ -1,0 +1,33 @@
+{
+  "name": "everyrecord-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "EveryRecord monorepo using pnpm and turbo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/example/everyrecord.git"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "test": "turbo test",
+    "lint": "turbo lint",
+    "format": "prettier --write '**/*.{js,ts,tsx,json,md}'",
+    "clean": "turbo clean && rimraf node_modules",
+    "zip": "node scripts/zip-project.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "turbo": "^1.11.3",
+    "prettier": "^3.0.3",
+    "rimraf": "^5.0.5"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "pnpm": ">=7.0.0"
+  },
+  "packageManager": "pnpm@8.9.2"
+}

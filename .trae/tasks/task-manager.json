@@ -1,0 +1,61 @@
+{
+  "tasks": [
+    {
+      "id": "task_001",
+      "title": "创建Trae开发核心数据存储目录",
+      "description": "创建.trae文件夹结构，包含memory、tasks、config、requirements、data等模块",
+      "status": "completed",
+      "priority": "high",
+      "category": "setup",
+      "createdDate": "2024-12-19",
+      "completedDate": "2024-12-19",
+      "tags": ["setup", "infrastructure", "trae"]
+    },
+    {
+      "id": "task_002",
+      "title": "建立需求确认协作规则",
+      "description": "将所有需求必须先与用户讨论并得到确认后才能开始实现的重要原则记录到项目规范中",
+      "status": "completed",
+      "priority": "high",
+      "category": "collaboration",
+      "createdDate": "2024-12-19",
+      "completedDate": "2024-12-19",
+      "tags": ["collaboration", "requirement_approval", "process"]
+    },
+    {
+      "id": "task_003",
+      "title": "配置Swagger隐藏Schema显示",
+      "description": "根据用户要求，配置Swagger文档不显示Schema部分，创建自定义DocumentFilter来隐藏components中的schemas",
+      "status": "completed",
+      "priority": "medium",
+      "category": "backend",
+      "createdDate": "2024-12-19",
+      "completedDate": "2024-12-19",
+      "tags": ["swagger", "configuration", "api_documentation"]
+    }
+  ],
+  "categories": [
+    "setup",
+    "backend",
+    "frontend",
+    "database",
+    "testing",
+    "deployment",
+    "documentation",
+    "requirement_discussion",
+    "collaboration"
+  ],
+  "statusTypes": [
+    "pending",
+    "in_progress",
+    "completed",
+    "blocked",
+    "cancelled"
+  ],
+  "metadata": {
+    "totalTasks": 3,
+    "completedTasks": 3,
+    "pendingTasks": 0,
+    "lastUpdated": "2024-12-19"
+  }
+}

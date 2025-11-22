@@ -1,0 +1,42 @@
+{
+  "projectName": "EveryRecord",
+  "projectType": "Personal Productivity Application",
+  "technologyStack": {
+    "backend": {
+      "framework": ".NET 10",
+      "language": "C#",
+      "database": "Entity Framework Core",
+      "architecture": "Clean Architecture"
+    },
+    "frontend": {
+      "framework": "React 19",
+      "language": "TypeScript",
+      "features": ["Server Components", "Suspense", "Strict Mode"]
+    }
+  },
+  "coreFeatures": [
+    "Blog post creation and management",
+    "Note-taking with tagging and search",
+    "Diary/journal functionality",
+    "Content categorization and filtering",
+    "Data export/import functionality",
+    "Offline-capable features",
+    "Personalized dashboards"
+  ],
+  "developmentContext": {
+    "currentPhase": "Initial Setup",
+    "lastUpdated": "2024-12-19",
+    "sessionHistory": [],
+    "keyDecisions": []
+  },
+  "projectStructure": {
+    "backend": {
+      "AppHost": "Application hosting and configuration",
+      "Application": "Business logic and use cases",
+      "Domain": "Domain models and business rules",
+      "Http": "API endpoints and controllers",
+      "Infrastructure": "Data access and external services",
+      "Shared": "Common utilities and shared resources"
+    }
+  }
+}
